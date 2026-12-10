@@ -5,7 +5,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="MarkdownSnippets.MsBuild" Version="30.0.1" />
-    <PackageVersion Include="Microsoft.Azure.Cosmos" Version="3.64.0" />
+    <PackageVersion Include="Microsoft.Azure.Cosmos" Version="3.65.0" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageVersion Include="ProjectDefaults" Version="1.0.194" />
