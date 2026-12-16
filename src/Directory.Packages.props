@@ -8,7 +8,7 @@
     <PackageVersion Include="Microsoft.Azure.Cosmos" Version="3.65.0" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
-    <PackageVersion Include="ProjectDefaults" Version="1.0.194" />
+    <PackageVersion Include="ProjectDefaults" Version="1.0.195" />
     <PackageVersion Include="Sbom" Version="1.0.0" />
     <PackageVersion Include="Verify" Version="33.9.2" />
     <PackageVersion Include="Verify.XunitV3" Version="33.9.2" />
